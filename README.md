@@ -355,6 +355,7 @@ Os prints abaixo apresentam os testes executados diretamente no terminal.
 <img width="1544" height="235" alt="Captura de tela 2026-12-06 211504" src="https://github.com/user-attachments/assets/672c5814-e94d-47d3-8882-ce478162a0c0" />
 
 **6. Consulta do pedido e do pagamento**
+
 <img width="584" height="154" alt="Captura de tela 2026-12-06 212235" src="https://github.com/user-attachments/assets/7f76b287-5b89-4aba-8dc8-75c2a4cd5976" />
 
 **7. Verificação da atualização do estoque e esvaziamento do carrinho**
