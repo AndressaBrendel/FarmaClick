@@ -1,0 +1,1 @@
+INSERT INTO User (id, email, password) VALUES (2, 'maria@teste.com', 'password');
